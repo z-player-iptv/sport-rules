@@ -1,15 +1,179 @@
 {
  "version": 1,
  "updated": "2026-11-29",
+ "groups": [
+  {
+   "id": "europe",
+   "names": {
+    "de": "Europapokal",
+    "en": "European cups",
+    "fr": "Coupes d’Europe"
+   },
+   "symbol": "ball",
+   "color": "#0D4221",
+   "durationMinutes": 120,
+   "overtimeMinutes": 30
+  },
+  {
+   "id": "germany",
+   "names": {
+    "de": "Deutschland",
+    "en": "Germany",
+    "fr": "Allemagne"
+   },
+   "symbol": "ball",
+   "color": "#0D4221",
+   "durationMinutes": 120,
+   "overtimeMinutes": 30
+  },
+  {
+   "id": "england",
+   "names": {
+    "de": "England",
+    "en": "England",
+    "fr": "Angleterre"
+   },
+   "symbol": "ball",
+   "color": "#0D4221",
+   "durationMinutes": 120,
+   "overtimeMinutes": 30
+  },
+  {
+   "id": "spain",
+   "names": {
+    "de": "Spanien",
+    "en": "Spain",
+    "fr": "Espagne"
+   },
+   "symbol": "ball",
+   "color": "#0D4221",
+   "durationMinutes": 120,
+   "overtimeMinutes": 30
+  },
+  {
+   "id": "italy",
+   "names": {
+    "de": "Italien",
+    "en": "Italy",
+    "fr": "Italie"
+   },
+   "symbol": "ball",
+   "color": "#0D4221",
+   "durationMinutes": 120,
+   "overtimeMinutes": 30
+  },
+  {
+   "id": "france",
+   "names": {
+    "de": "Frankreich",
+    "en": "France",
+    "fr": "France"
+   },
+   "symbol": "ball",
+   "color": "#0D4221",
+   "durationMinutes": 120,
+   "overtimeMinutes": 30
+  },
+  {
+   "id": "moreCountries",
+   "names": {
+    "de": "Weitere Länder",
+    "en": "More countries",
+    "fr": "Autres pays"
+   },
+   "symbol": "ball",
+   "color": "#0D4221",
+   "durationMinutes": 120,
+   "overtimeMinutes": 30
+  },
+  {
+   "id": "national",
+   "names": {
+    "de": "Länderspiele",
+    "en": "Internationals",
+    "fr": "Matchs internationaux"
+   },
+   "symbol": "ball",
+   "color": "#14294D",
+   "durationMinutes": 120,
+   "overtimeMinutes": 30
+  },
+  {
+   "id": "formula1",
+   "names": {
+    "de": "Motorsport",
+    "en": "Motorsport",
+    "fr": "Sport automobile"
+   },
+   "symbol": "flag",
+   "color": "#292E36",
+   "durationMinutes": 150,
+   "overtimeMinutes": 120
+  },
+  {
+   "id": "us",
+   "names": {
+    "de": "US-Ligen",
+    "en": "US leagues",
+    "fr": "Ligues américaines"
+   },
+   "symbol": "trophy",
+   "color": "#2E2E2E",
+   "durationMinutes": 120,
+   "overtimeMinutes": 60
+  },
+  {
+   "id": "darts",
+   "names": {
+    "de": "Darts",
+    "en": "Darts",
+    "fr": "Fléchettes"
+   },
+   "symbol": "darts",
+   "color": "#0F3324",
+   "durationMinutes": 120,
+   "overtimeMinutes": 30
+  },
+  {
+   "id": "winter",
+   "names": {
+    "de": "Wintersport",
+    "en": "Winter sports",
+    "fr": "Sports d’hiver"
+   },
+   "symbol": "snowflake",
+   "color": "#1F3D5C",
+   "durationMinutes": 120,
+   "overtimeMinutes": 60
+  },
+  {
+   "id": "cycling",
+   "names": {
+    "de": "Radsport",
+    "en": "Cycling",
+    "fr": "Cyclisme"
+   },
+   "symbol": "bicycle",
+   "color": "#382E1A",
+   "durationMinutes": 300,
+   "overtimeMinutes": 60
+  }
+ ],
  "competitions": [
   {
    "id": "uefa.champions",
    "sport": "football",
    "name": "Champions League",
+   "names": {
+    "fr": "Ligue des champions"
+   },
    "group": "europe",
    "rank": 0,
    "shown": true,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/2.png",
+   "espn": [
+    "uefa.champions"
+   ],
    "keywords": [
     "champions league",
     "ligue des champions",
@@ -86,6 +250,9 @@
    "rank": 1,
    "shown": true,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/2061.png",
+   "espn": [
+    "ger.dfb_pokal"
+   ],
    "keywords": [
     "dfb pokal"
    ],
@@ -158,6 +325,9 @@
    "rank": 4,
    "shown": true,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/97.png",
+   "espn": [
+    "ger.2"
+   ],
    "keywords": [
     "2 bundesliga",
     "2 bl"
@@ -295,10 +465,17 @@
    "id": "aut.1",
    "sport": "football",
    "name": "Bundesliga (Österreich)",
+   "names": {
+    "en": "Bundesliga (Austria)",
+    "fr": "Bundesliga (Autriche)"
+   },
    "group": "moreCountries",
    "rank": 4,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/5.png",
+   "espn": [
+    "aut.1"
+   ],
    "keywords": [
     "admiral bundesliga",
     "admiral bl",
@@ -372,6 +549,9 @@
    "rank": 1,
    "shown": true,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/10.png",
+   "espn": [
+    "ger.1"
+   ],
    "keywords": [
     "bundesliga",
     "bl"
@@ -443,10 +623,16 @@
    "id": "uefa.europa",
    "sport": "football",
    "name": "Europa League",
+   "names": {
+    "fr": "Ligue Europa"
+   },
    "group": "europe",
    "rank": 2,
    "shown": true,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/2310.png",
+   "espn": [
+    "uefa.europa"
+   ],
    "keywords": [
     "europa league",
     "uefa el",
@@ -521,6 +707,9 @@
    "rank": 2,
    "shown": true,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png",
+   "espn": [
+    "eng.1"
+   ],
    "keywords": [
     "premier league",
     "pl",
@@ -592,6 +781,9 @@
    "rank": 5,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/107.png",
+   "espn": [
+    "esp.2"
+   ],
    "keywords": [
     "laliga 2",
     "la liga 2",
@@ -665,6 +857,9 @@
    "rank": 3,
    "shown": true,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png",
+   "espn": [
+    "esp.1"
+   ],
    "keywords": [
     "laliga",
     "la liga"
@@ -735,6 +930,9 @@
    "rank": 3,
    "shown": true,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png",
+   "espn": [
+    "ita.1"
+   ],
    "keywords": [
     "serie a"
    ],
@@ -807,6 +1005,9 @@
    "rank": 3,
    "shown": true,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/9.png",
+   "espn": [
+    "fra.1"
+   ],
    "keywords": [
     "ligue 1",
     "ligue1"
@@ -873,10 +1074,16 @@
    "id": "uefa.europa.conf",
    "sport": "football",
    "name": "Conference League",
+   "names": {
+    "fr": "Ligue Europa Conférence"
+   },
    "group": "europe",
    "rank": 4,
    "shown": true,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/20296.png",
+   "espn": [
+    "uefa.europa.conf"
+   ],
    "keywords": [
     "conference league"
    ],
@@ -946,6 +1153,9 @@
    "rank": 4,
    "shown": true,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/41.png",
+   "espn": [
+    "eng.league_cup"
+   ],
    "keywords": [
     "carabao cup",
     "efl cup"
@@ -1019,6 +1229,9 @@
    "rank": 4,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/40.png",
+   "espn": [
+    "eng.fa"
+   ],
    "keywords": [
     "fa cup",
     "emirates fa cup"
@@ -1092,6 +1305,9 @@
    "rank": 5,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/24.png",
+   "espn": [
+    "eng.2"
+   ],
    "keywords": [
     "efl championship",
     "sky bet championship",
@@ -1165,6 +1381,9 @@
    "rank": 4,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/80.png",
+   "espn": [
+    "esp.copa_del_rey"
+   ],
    "keywords": [
     "copa del rey"
    ],
@@ -1237,6 +1456,9 @@
    "rank": 4,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2192.png",
+   "espn": [
+    "ita.coppa_italia"
+   ],
    "keywords": [
     "coppa italia"
    ],
@@ -1310,6 +1532,9 @@
    "rank": 5,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/99.png",
+   "espn": [
+    "ita.2"
+   ],
    "keywords": [
     "serie b",
     "serie bkt"
@@ -1383,6 +1608,9 @@
    "rank": 4,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/182.png",
+   "espn": [
+    "fra.coupe_de_france"
+   ],
    "keywords": [
     "coupe de france"
    ],
@@ -1455,6 +1683,9 @@
    "rank": 5,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/96.png",
+   "espn": [
+    "fra.2"
+   ],
    "keywords": [
     "ligue 2",
     "ligue2"
@@ -1525,6 +1756,9 @@
    "rank": 4,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/11.png",
+   "espn": [
+    "ned.1"
+   ],
    "keywords": [
     "eredivisie"
    ],
@@ -1594,6 +1828,9 @@
    "rank": 4,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/14.png",
+   "espn": [
+    "por.1"
+   ],
    "keywords": [
     "primeira liga",
     "liga portugal"
@@ -1665,6 +1902,9 @@
    "rank": 4,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/18.png",
+   "espn": [
+    "tur.1"
+   ],
    "keywords": [
     "super lig",
     "trendyol super lig"
@@ -1735,6 +1975,9 @@
    "rank": 4,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/6.png",
+   "espn": [
+    "bel.1"
+   ],
    "keywords": [
     "jupiler pro league",
     "belgian pro league"
@@ -1805,10 +2048,17 @@
    "id": "sui.1",
    "sport": "football",
    "name": "Super League (Schweiz)",
+   "names": {
+    "en": "Super League (Switzerland)",
+    "fr": "Super League (Suisse)"
+   },
    "group": "moreCountries",
    "rank": 4,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/17.png",
+   "espn": [
+    "sui.1"
+   ],
    "keywords": [
     "swiss super league",
     "schweizer super league",
@@ -1877,6 +2127,10 @@
    "id": "sui-cup",
    "sport": "football",
    "name": "Schweizer Cup",
+   "names": {
+    "en": "Swiss Cup",
+    "fr": "Coupe de Suisse"
+   },
    "group": "moreCountries",
    "rank": 4,
    "shown": false,
@@ -1954,6 +2208,9 @@
    "rank": 4,
    "shown": false,
    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/45.png",
+   "espn": [
+    "sco.1"
+   ],
    "keywords": [
     "scottish premiership",
     "spfl",
@@ -2021,10 +2278,19 @@
    "id": "national-teams",
    "sport": "football",
    "name": "Länderspiel",
+   "names": {
+    "en": "Internationals",
+    "fr": "Matchs internationaux"
+   },
    "group": "national",
    "rank": 1,
    "shown": true,
    "logo": null,
+   "espn": [
+    "uefa.nations",
+    "fifa.friendly",
+    "caf.nations_qual"
+   ],
    "keywords": [
     "landerspiel",
     "wm qualifikation",
@@ -2067,6 +2333,10 @@
    "id": "national-teams-women",
    "sport": "football",
    "name": "Länderspiel Frauen",
+   "names": {
+    "en": "Women’s internationals",
+    "fr": "Matchs internationaux féminins"
+   },
    "group": "national",
    "rank": 3,
    "shown": false,
@@ -2102,6 +2372,10 @@
    "id": "handball-national",
    "sport": "handball",
    "name": "Handball-Länderspiel",
+   "names": {
+    "en": "Handball internationals",
+    "fr": "Handball : matchs internationaux"
+   },
    "group": "national",
    "rank": 2,
    "shown": true,
@@ -2138,6 +2412,10 @@
    "id": "handball-national-women",
    "sport": "handball",
    "name": "Handball-Länderspiel Frauen",
+   "names": {
+    "en": "Women’s handball internationals",
+    "fr": "Handball : matchs internationaux féminins"
+   },
    "group": "national",
    "rank": 3,
    "shown": false,
@@ -2163,6 +2441,10 @@
    "id": "f1",
    "sport": "formula1",
    "name": "Formel 1",
+   "names": {
+    "en": "Formula 1",
+    "fr": "Formule 1"
+   },
    "group": "formula1",
    "rank": 1,
    "shown": true,
@@ -2199,6 +2481,9 @@
    "rank": 2,
    "shown": true,
    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500-dark/nfl.png",
+   "espn": [
+    "nfl"
+   ],
    "keywords": [
     "nfl",
     "super bowl"
@@ -2218,6 +2503,9 @@
    "rank": 3,
    "shown": true,
    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png",
+   "espn": [
+    "nba"
+   ],
    "keywords": [
     "nba"
    ],
@@ -2236,6 +2524,9 @@
    "rank": 3,
    "shown": true,
    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500-dark/nhl.png",
+   "espn": [
+    "nhl"
+   ],
    "keywords": [
     "nhl"
    ],
@@ -2250,6 +2541,9 @@
    "id": "darts",
    "sport": "darts",
    "name": "Darts",
+   "names": {
+    "fr": "Fléchettes"
+   },
    "group": "darts",
    "rank": 3,
    "shown": true,
@@ -2275,6 +2569,9 @@
    "id": "alpine-skiing",
    "sport": "alpineSkiing",
    "name": "Ski alpin",
+   "names": {
+    "en": "Alpine skiing"
+   },
    "group": "winter",
    "rank": 2,
    "shown": true,
@@ -2303,6 +2600,10 @@
    "id": "ski-cross",
    "sport": "skiCross",
    "name": "Ski- und Snowboardcross",
+   "names": {
+    "en": "Ski and snowboard cross",
+    "fr": "Skicross et snowboardcross"
+   },
    "group": "winter",
    "rank": 3,
    "shown": true,
@@ -2341,6 +2642,10 @@
    "id": "nordic-combined",
    "sport": "nordicCombined",
    "name": "Nordische Kombination",
+   "names": {
+    "en": "Nordic combined",
+    "fr": "Combiné nordique"
+   },
    "group": "winter",
    "rank": 3,
    "shown": true,
@@ -2358,6 +2663,10 @@
    "id": "ski-jumping",
    "sport": "skiJumping",
    "name": "Skispringen",
+   "names": {
+    "en": "Ski jumping",
+    "fr": "Saut à ski"
+   },
    "group": "winter",
    "rank": 2,
    "shown": true,
@@ -2378,6 +2687,10 @@
    "id": "cross-country",
    "sport": "crossCountry",
    "name": "Langlauf",
+   "names": {
+    "en": "Cross-country skiing",
+    "fr": "Ski de fond"
+   },
    "group": "winter",
    "rank": 2,
    "shown": true,
@@ -2436,6 +2749,10 @@
    "id": "bobsleigh",
    "sport": "bobsleigh",
    "name": "Bob",
+   "names": {
+    "en": "Bobsleigh",
+    "fr": "Bobsleigh"
+   },
    "group": "winter",
    "rank": 3,
    "shown": true,
@@ -2457,6 +2774,10 @@
    "id": "luge",
    "sport": "luge",
    "name": "Rodeln",
+   "names": {
+    "en": "Luge",
+    "fr": "Luge"
+   },
    "group": "winter",
    "rank": 3,
    "shown": true,
@@ -2504,6 +2825,10 @@
    "id": "freestyle-skiing",
    "sport": "freestyleSkiing",
    "name": "Ski Freestyle",
+   "names": {
+    "en": "Freestyle skiing",
+    "fr": "Ski acrobatique"
+   },
    "group": "winter",
    "rank": 3,
    "shown": true,
@@ -2540,6 +2865,10 @@
    "id": "figure-skating",
    "sport": "figureSkating",
    "name": "Eiskunstlauf",
+   "names": {
+    "en": "Figure skating",
+    "fr": "Patinage artistique"
+   },
    "group": "winter",
    "rank": 3,
    "shown": true,
@@ -2578,6 +2907,10 @@
    "id": "road-cycling",
    "sport": "cycling",
    "name": "Straßenradsport",
+   "names": {
+    "en": "Road cycling",
+    "fr": "Cyclisme sur route"
+   },
    "group": "cycling",
    "rank": 2,
    "shown": true,
