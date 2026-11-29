@@ -1,4 +1,4 @@
 # sport-rules
 
-Die Sportarten-Tabelle der App Z-Player, wie die Apps sie laden: `sport-competitions.json`.
-Wird automatisch veröffentlicht; Änderungen hier werden überschrieben.
+The sport competition table of the Z-Player apps, as the apps load it: `sport-competitions.json`.
+Published automatically; changes made here are overwritten.
