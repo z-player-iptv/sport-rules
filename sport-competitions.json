@@ -1074,9 +1074,6 @@
    "id": "uefa.europa.conf",
    "sport": "football",
    "name": "Conference League",
-   "names": {
-    "fr": "Ligue Europa Conférence"
-   },
    "group": "europe",
    "rank": 4,
    "shown": true,
