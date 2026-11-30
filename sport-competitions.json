@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "groups": [
   {
    "id": "europe",
@@ -157,6 +157,18 @@
    "color": "#382E1A",
    "durationMinutes": 300,
    "overtimeMinutes": 60
+  },
+  {
+   "id": "aquatics",
+   "names": {
+    "de": "Schwimmsport",
+    "en": "Aquatics",
+    "fr": "Natation"
+   },
+   "symbol": "swim",
+   "color": "#1F4E5C",
+   "durationMinutes": 150,
+   "overtimeMinutes": 45
   }
  ],
  "competitions": [
@@ -2926,6 +2938,28 @@
     "flandern rundfahrt",
     "mailand sanremo",
     "uci world tour"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "swimming",
+   "sport": "swimming",
+   "name": "Schwimmen",
+   "names": {
+    "en": "Swimming",
+    "fr": "Natation"
+   },
+   "group": "aquatics",
+   "rank": 3,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "schwimmen kurzbahn",
+    "kurzbahn wm",
+    "kurzbahn weltmeisterschaften"
    ],
    "excluding": [],
    "top": [],
