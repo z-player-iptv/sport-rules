@@ -2306,7 +2306,11 @@
     "wm qualifikation",
     "em qualifikation",
     "nations league",
-    "world cup qualifier"
+    "world cup qualifier",
+    "qualifikation zur em",
+    "qualifikation zur fussball em",
+    "auslosung der qualifikationsgruppen",
+    "qualifikation zur euro"
    ],
    "excluding": [
     "frauen",
@@ -2356,7 +2360,9 @@
     "wm qualifikation frauen",
     "frauen wm qualifikation",
     "damen wm qualifikation",
-    "wm qualifikation damen"
+    "wm qualifikation damen",
+    "frauen wm",
+    "fussball wm der frauen"
    ],
    "excluding": [
     "u17",
