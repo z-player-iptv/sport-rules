@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-04",
  "groups": [
   {
    "id": "europe",
@@ -2072,7 +2072,8 @@
     "swiss super league",
     "schweizer super league",
     "super league schweiz",
-    "brack ch super league"
+    "brack ch super league",
+    "fussball super league"
    ],
    "excluding": [
     "frauen",
@@ -2353,7 +2354,9 @@
    "keywords": [
     "frauen landerspiel",
     "wm qualifikation frauen",
-    "frauen wm qualifikation"
+    "frauen wm qualifikation",
+    "damen wm qualifikation",
+    "wm qualifikation damen"
    ],
    "excluding": [
     "u17",
@@ -2432,7 +2435,9 @@
    "keywords": [
     "handball em frauen",
     "handball em der frauen",
-    "frauenhandball em"
+    "frauenhandball em",
+    "handball em damen",
+    "handball damen em"
    ],
    "excluding": [
     "u17",
@@ -2661,7 +2666,8 @@
    "logo": null,
    "keywords": [
     "nordische kombination",
-    "nordic combined"
+    "nordic combined",
+    "nordische kombi"
    ],
    "excluding": [],
    "top": [],
