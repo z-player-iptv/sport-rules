@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-10",
  "groups": [
   {
    "id": "europe",
@@ -169,6 +169,30 @@
    "color": "#1F4E5C",
    "durationMinutes": 150,
    "overtimeMinutes": 45
+  },
+  {
+   "id": "teamsports",
+   "names": {
+    "de": "Mannschaftssport",
+    "en": "Team sports",
+    "fr": "Sports collectifs"
+   },
+   "symbol": "trophy",
+   "color": "#3A2F4A",
+   "durationMinutes": 150,
+   "overtimeMinutes": 45
+  },
+  {
+   "id": "otherSports",
+   "names": {
+    "de": "Weitere Sportarten",
+    "en": "Other sports",
+    "fr": "Autres sports"
+   },
+   "symbol": "trophy",
+   "color": "#4A3F55",
+   "durationMinutes": 150,
+   "overtimeMinutes": 45
   }
  ],
  "competitions": [
@@ -245,7 +269,13 @@
     "trinidad",
     "albania",
     "kosovo",
-    "lithuania"
+    "lithuania",
+    "afc champions league",
+    "cev champions league",
+    "ehf",
+    "magdeburg",
+    "fuchse berlin",
+    "fuechse berlin"
    ],
    "top": [
     "finale",
@@ -1003,7 +1033,8 @@
     "lithuania",
     "brasil",
     "brazil",
-    "brasileirao"
+    "brasileirao",
+    "ligapro"
    ],
    "top": [],
    "notTop": [],
@@ -2362,7 +2393,8 @@
     "damen wm qualifikation",
     "wm qualifikation damen",
     "frauen wm",
-    "fussball wm der frauen"
+    "fussball wm der frauen",
+    "wm 2027 frauen"
    ],
    "excluding": [
     "u17",
@@ -2443,7 +2475,8 @@
     "handball em der frauen",
     "frauenhandball em",
     "handball em damen",
-    "handball damen em"
+    "handball damen em",
+    "handball damen europameisterschaft"
    ],
    "excluding": [
     "u17",
@@ -2554,6 +2587,60 @@
    "top": [
     "stanley cup final"
    ],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "basketball-europe",
+   "sport": "basketball",
+   "name": "Basketball live",
+   "names": {
+    "en": "Basketball live",
+    "fr": "Basketball en direct"
+   },
+   "keywords": [
+    "basketball live",
+    "gladiators trier",
+    "euroleague",
+    "basketball champions league",
+    "basketball eurocup",
+    "live eurocup",
+    "basketball herren superliga",
+    "liga endesa"
+   ],
+   "excluding": [
+    "nba"
+   ],
+   "group": "teamsports",
+   "rank": 4,
+   "shown": false,
+   "logo": null,
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "ice-hockey-national",
+   "sport": "iceHockey",
+   "name": "Eishockey-Länderspiele",
+   "names": {
+    "en": "Ice hockey internationals",
+    "fr": "Hockey sur glace: matchs internationaux"
+   },
+   "keywords": [
+    "euro hockey tour",
+    "swiss ice hockey games"
+   ],
+   "excluding": [
+    "frauen",
+    "damen",
+    "nhl"
+   ],
+   "group": "teamsports",
+   "rank": 4,
+   "shown": false,
+   "logo": null,
+   "top": [],
    "notTop": [],
    "panelLeagues": []
   },
@@ -2673,7 +2760,8 @@
    "keywords": [
     "nordische kombination",
     "nordic combined",
-    "nordische kombi"
+    "nordische kombi",
+    "nok weltcup"
    ],
    "excluding": [],
    "top": [],
@@ -2695,7 +2783,8 @@
    "keywords": [
     "skispringen",
     "ski jumping",
-    "vierschanzentournee"
+    "vierschanzentournee",
+    "skisprung"
    ],
    "excluding": [],
    "top": [
@@ -2807,7 +2896,8 @@
     "rodeln",
     "rennrodeln",
     "rodel",
-    "doppelsitzer"
+    "doppelsitzer",
+    "luge world cup"
    ],
    "excluding": [],
    "top": [],
@@ -2974,6 +3064,165 @@
     "kurzbahn weltmeisterschaften"
    ],
    "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "equestrian",
+   "sport": "equestrian",
+   "name": "Reiten",
+   "names": {
+    "en": "Equestrian",
+    "fr": "Équitation"
+   },
+   "group": "otherSports",
+   "rank": 5,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "reiten",
+    "reitturnier",
+    "springreiten"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "table-tennis",
+   "sport": "tableTennis",
+   "name": "Tischtennis",
+   "names": {
+    "en": "Table tennis",
+    "fr": "Tennis de table"
+   },
+   "group": "otherSports",
+   "rank": 5,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "tischtennis"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "tennis",
+   "sport": "tennis",
+   "name": "Tennis",
+   "names": {
+    "en": "Tennis",
+    "fr": "Tennis"
+   },
+   "group": "otherSports",
+   "rank": 4,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "tennis",
+    "atp"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "volleyball",
+   "sport": "volleyball",
+   "name": "Volleyball",
+   "names": {
+    "en": "Volleyball",
+    "fr": "Volley-ball"
+   },
+   "group": "otherSports",
+   "rank": 5,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "volleyball",
+    "cev champions league"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "snooker",
+   "sport": "snooker",
+   "name": "Snooker",
+   "group": "otherSports",
+   "rank": 5,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "snooker"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "eng-wsl",
+   "sport": "football",
+   "name": "Women's Super League",
+   "group": "england",
+   "rank": 5,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "women s super league",
+    "live wsl"
+   ],
+   "excluding": [
+    "rugby",
+    "netball",
+    "handball",
+    "volleyball",
+    "hockey",
+    "u21",
+    "u23"
+   ],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "ger-frauen-bundesliga",
+   "sport": "football",
+   "name": "Frauen-Bundesliga",
+   "names": {
+    "en": "Women's Bundesliga",
+    "fr": "Bundesliga féminine"
+   },
+   "group": "germany",
+   "rank": 5,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "frauen bundesliga",
+    "bundesliga frauen",
+    "bundesliga der frauen"
+   ],
+   "excluding": [
+    "handball",
+    "basketball",
+    "volleyball",
+    "eishockey",
+    "hockey",
+    "tischtennis",
+    "futsal",
+    "2 frauen bundesliga",
+    "2 bundesliga",
+    "u17",
+    "u20"
+   ],
    "top": [],
    "notTop": [],
    "panelLeagues": []
