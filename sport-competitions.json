@@ -2419,6 +2419,46 @@
    "panelLeagues": []
   },
   {
+   "id": "handball-cl",
+   "sport": "handball",
+   "name": "Handball Champions League",
+   "names": {
+    "fr": "Ligue des champions de handball"
+   },
+   "group": "teamsports",
+   "rank": 3,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "handball champions league",
+    "champions league handball",
+    "ehf champions league",
+    "champions league sc magdeburg",
+    "champions league fuchse berlin",
+    "champions league fuechse berlin"
+   ],
+   "excluding": [
+    "frauen",
+    "women",
+    "womens",
+    "damen",
+    "femminile",
+    "feminin",
+    "feminine",
+    "vrouwen",
+    "u17",
+    "u19",
+    "u20",
+    "u21",
+    "u23",
+    "ii",
+    "w"
+   ],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
    "id": "handball-national",
    "sport": "handball",
    "name": "Handball-Länderspiel",
