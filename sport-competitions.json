@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-15",
  "groups": [
   {
    "id": "europe",
@@ -285,6 +285,44 @@
    "panelLeagues": []
   },
   {
+   "id": "uefa-women-champions",
+   "sport": "football",
+   "name": "Champions League der Frauen",
+   "names": {
+    "en": "Women’s Champions League",
+    "fr": "Ligue des champions féminine"
+   },
+   "group": "europe",
+   "rank": 2,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "champions league frauen",
+    "champions league der frauen",
+    "frauen champions league",
+    "women s champions league",
+    "champions league women"
+   ],
+   "excluding": [
+    "handball",
+    "basketball",
+    "volleyball",
+    "hockey",
+    "eishockey",
+    "ehf",
+    "cev",
+    "afc",
+    "u17",
+    "u19",
+    "u20",
+    "u21",
+    "u23"
+   ],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
    "id": "ger.dfb_pokal",
    "sport": "football",
    "name": "DFB-Pokal",
@@ -426,7 +464,10 @@
     "trinidad",
     "albania",
     "kosovo",
-    "lithuania"
+    "lithuania",
+    "kegeln",
+    "sportkegeln",
+    "rollhockey"
    ],
    "top": [],
    "notTop": [],
@@ -655,7 +696,12 @@
     "osterreichische",
     "austrian",
     "admiral",
-    "3 liga"
+    "3 liga",
+    "kegeln",
+    "sportkegeln",
+    "rollhockey",
+    "junioren",
+    "u 19"
    ],
    "top": [],
    "notTop": [],
@@ -809,7 +855,10 @@
     "trinidad",
     "albania",
     "kosovo",
-    "lithuania"
+    "lithuania",
+    "antigua",
+    "seychelles",
+    "sierra leone"
    ],
    "top": [],
    "notTop": [],
@@ -868,7 +917,6 @@
     "liberia",
     "lesotho",
     "uae",
-    "andorra",
     "new zealand",
     "ghana",
     "kenya",
@@ -1107,7 +1155,9 @@
     "trinidad",
     "albania",
     "kosovo",
-    "lithuania"
+    "lithuania",
+    "burkina faso",
+    "congo"
    ],
    "top": [],
    "notTop": [],
@@ -1463,7 +1513,6 @@
     "liberia",
     "lesotho",
     "uae",
-    "andorra",
     "new zealand",
     "ghana",
     "kenya",
@@ -2459,6 +2508,38 @@
    "panelLeagues": []
   },
   {
+   "id": "handball-bundesliga",
+   "sport": "handball",
+   "name": "Handball-Ligen (HBL, HLA)",
+   "names": {
+    "en": "Handball leagues (Germany, Austria)",
+    "fr": "Handball : championnats (Allemagne, Autriche)"
+   },
+   "group": "teamsports",
+   "rank": 3,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "handball bundesliga",
+    "handball herren hla",
+    "handball liga austria"
+   ],
+   "excluding": [
+    "frauen",
+    "women",
+    "womens",
+    "damen",
+    "u17",
+    "u19",
+    "u20",
+    "u21",
+    "u23"
+   ],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
    "id": "handball-national",
    "sport": "handball",
    "name": "Handball-Länderspiel",
@@ -2680,6 +2761,40 @@
    "rank": 4,
    "shown": false,
    "logo": null,
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "ice-hockey-leagues",
+   "sport": "iceHockey",
+   "name": "Eishockey-Ligen (Europa)",
+   "names": {
+    "en": "Ice hockey leagues (Europe)",
+    "fr": "Hockey sur glace : championnats européens"
+   },
+   "group": "teamsports",
+   "rank": 4,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "ice hockey league",
+    "champions hockey league",
+    "svenska hockeyligan",
+    "deutsche eishockey liga"
+   ],
+   "excluding": [
+    "frauen",
+    "women",
+    "womens",
+    "damen",
+    "u17",
+    "u19",
+    "u20",
+    "u21",
+    "u23",
+    "nhl"
+   ],
    "top": [],
    "notTop": [],
    "panelLeagues": []
@@ -3026,7 +3141,15 @@
    "logo": null,
    "keywords": [
     "eiskunstlauf",
-    "figure skating"
+    "figure skating",
+    "eistanz",
+    "rhythmustanz",
+    "kurzprogramm",
+    "isu grand prix",
+    "isu junior grand prix",
+    "kür der paare",
+    "kür der männer",
+    "kür der frauen"
    ],
    "excluding": [],
    "top": [],
@@ -3123,7 +3246,9 @@
    "keywords": [
     "reiten",
     "reitturnier",
-    "springreiten"
+    "springreiten",
+    "fei jumping world cup",
+    "horse show"
    ],
    "excluding": [],
    "top": [],
@@ -3143,7 +3268,8 @@
    "shown": false,
    "logo": null,
    "keywords": [
-    "tischtennis"
+    "tischtennis",
+    "table tennis"
    ],
    "excluding": [],
    "top": [],
@@ -3209,6 +3335,68 @@
    "panelLeagues": []
   },
   {
+   "id": "rugby",
+   "sport": "rugby",
+   "name": "Rugby",
+   "group": "otherSports",
+   "rank": 6,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "rugby",
+    "champions cup",
+    "epcr challenge cup",
+    "top 14",
+    "pro d2"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "golf",
+   "sport": "golf",
+   "name": "Golf",
+   "group": "otherSports",
+   "rank": 6,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "golf",
+    "pga tour",
+    "dp world tour"
+   ],
+   "excluding": [
+    "vw",
+    "volkswagen"
+   ],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "cricket",
+   "sport": "cricket",
+   "name": "Cricket",
+   "group": "otherSports",
+   "rank": 6,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "cricket",
+    "t20",
+    "ilt20",
+    "odi",
+    "wbbl",
+    "big bash"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
    "id": "eng-wsl",
    "sport": "football",
    "name": "Women's Super League",
@@ -3218,7 +3406,8 @@
    "logo": null,
    "keywords": [
     "women s super league",
-    "live wsl"
+    "live wsl",
+    "wsl"
    ],
    "excluding": [
     "rugby",
@@ -3227,7 +3416,8 @@
     "volleyball",
     "hockey",
     "u21",
-    "u23"
+    "u23",
+    "rwanda"
    ],
    "top": [],
    "notTop": [],
