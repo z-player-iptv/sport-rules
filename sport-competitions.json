@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "groups": [
   {
    "id": "europe",
@@ -637,7 +637,8 @@
    ],
    "keywords": [
     "bundesliga",
-    "bl"
+    "bl",
+    "b liga"
    ],
    "excluding": [
     "frauen",
@@ -1401,7 +1402,89 @@
    "keywords": [
     "efl championship",
     "sky bet championship",
-    "english championship"
+    "english championship",
+    "efl"
+   ],
+   "excluding": [
+    "frauen",
+    "women",
+    "womens",
+    "damen",
+    "femminile",
+    "feminin",
+    "feminine",
+    "vrouwen",
+    "u17",
+    "u19",
+    "u20",
+    "u21",
+    "u23",
+    "ii",
+    "w",
+    "handball",
+    "basketball",
+    "volleyball",
+    "eishockey",
+    "hockey",
+    "tischtennis",
+    "darts",
+    "futsal",
+    "esports",
+    "rugby",
+    "lebanon",
+    "kitts",
+    "nevis",
+    "malawi",
+    "zambia",
+    "tanzania",
+    "burundi",
+    "liberia",
+    "lesotho",
+    "uae",
+    "andorra",
+    "new zealand",
+    "ghana",
+    "kenya",
+    "uganda",
+    "nigeria",
+    "egypt",
+    "bangladesh",
+    "india",
+    "nepal",
+    "kuwait",
+    "jamaica",
+    "barbados",
+    "trinidad",
+    "albania",
+    "kosovo",
+    "lithuania",
+    "league one",
+    "league two",
+    "efl trophy"
+   ],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": [
+    "championship"
+   ]
+  },
+  {
+   "id": "eng-efl-lower",
+   "sport": "football",
+   "name": "EFL League One & Two",
+   "group": "england",
+   "rank": 5,
+   "shown": false,
+   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/25.png",
+   "espn": [
+    "eng.3",
+    "eng.4"
+   ],
+   "keywords": [
+    "efl league one",
+    "efl league two",
+    "sky bet league one",
+    "sky bet league two"
    ],
    "excluding": [
     "frauen",
@@ -1460,7 +1543,8 @@
    "top": [],
    "notTop": [],
    "panelLeagues": [
-    "championship"
+    "league one",
+    "league two"
    ]
   },
   {
@@ -2365,6 +2449,82 @@
    "panelLeagues": []
   },
   {
+   "id": "aus.1",
+   "sport": "football",
+   "name": "A-League",
+   "group": "moreCountries",
+   "rank": 5,
+   "shown": false,
+   "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/1308.png",
+   "espn": [
+    "aus.1"
+   ],
+   "keywords": [
+    "live a league",
+    "a league men",
+    "fussball a league"
+   ],
+   "excluding": [
+    "frauen",
+    "women",
+    "womens",
+    "damen",
+    "femminile",
+    "feminin",
+    "feminine",
+    "vrouwen",
+    "u17",
+    "u19",
+    "u20",
+    "u21",
+    "u23",
+    "ii",
+    "w",
+    "handball",
+    "basketball",
+    "volleyball",
+    "eishockey",
+    "hockey",
+    "tischtennis",
+    "darts",
+    "futsal",
+    "esports",
+    "rugby",
+    "lebanon",
+    "kitts",
+    "nevis",
+    "malawi",
+    "zambia",
+    "tanzania",
+    "burundi",
+    "liberia",
+    "lesotho",
+    "uae",
+    "andorra",
+    "new zealand",
+    "ghana",
+    "kenya",
+    "uganda",
+    "nigeria",
+    "egypt",
+    "bangladesh",
+    "india",
+    "nepal",
+    "kuwait",
+    "jamaica",
+    "barbados",
+    "trinidad",
+    "albania",
+    "kosovo",
+    "lithuania"
+   ],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": [
+    "a league men"
+   ]
+  },
+  {
    "id": "national-teams",
    "sport": "football",
    "name": "Länderspiel",
@@ -2775,13 +2935,15 @@
    },
    "group": "teamsports",
    "rank": 4,
-   "shown": false,
+   "shown": true,
    "logo": null,
    "keywords": [
     "ice hockey league",
     "champions hockey league",
     "svenska hockeyligan",
-    "deutsche eishockey liga"
+    "deutsche eishockey liga",
+    "live del",
+    "spengler cup"
    ],
    "excluding": [
     "frauen",
@@ -2795,6 +2957,26 @@
     "u23",
     "nhl"
    ],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "field-hockey",
+   "sport": "fieldHockey",
+   "name": "Feldhockey",
+   "names": {
+    "en": "Field hockey",
+    "fr": "Hockey sur gazon"
+   },
+   "group": "teamsports",
+   "rank": 5,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "fih pro league"
+   ],
+   "excluding": [],
    "top": [],
    "notTop": [],
    "panelLeagues": []
@@ -3060,6 +3242,22 @@
    "panelLeagues": []
   },
   {
+   "id": "curling",
+   "sport": "curling",
+   "name": "Curling",
+   "group": "winter",
+   "rank": 5,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "curling"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
    "id": "snowboard",
    "sport": "snowboard",
    "name": "Snowboard",
@@ -3224,7 +3422,8 @@
    "keywords": [
     "schwimmen kurzbahn",
     "kurzbahn wm",
-    "kurzbahn weltmeisterschaften"
+    "kurzbahn weltmeisterschaften",
+    "international swimming league"
    ],
    "excluding": [],
    "top": [],
@@ -3311,7 +3510,8 @@
    "logo": null,
    "keywords": [
     "volleyball",
-    "cev champions league"
+    "cev champions league",
+    "plusliga"
    ],
    "excluding": [],
    "top": [],
@@ -3347,7 +3547,11 @@
     "champions cup",
     "epcr challenge cup",
     "top 14",
-    "pro d2"
+    "pro d2",
+    "gallagher prem",
+    "gallagher premiership",
+    "urc",
+    "united rugby championship"
    ],
    "excluding": [],
    "top": [],
@@ -3453,6 +3657,85 @@
     "u17",
     "u20"
    ],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "judo",
+   "sport": "judo",
+   "name": "Judo",
+   "group": "otherSports",
+   "rank": 5,
+   "shown": true,
+   "logo": null,
+   "keywords": [
+    "judo"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "powerboat",
+   "sport": "powerboating",
+   "name": "Motorbootsport",
+   "names": {
+    "en": "Powerboat racing"
+   },
+   "group": "otherSports",
+   "rank": 8,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "f1h2o",
+    "motorbootsport",
+    "aquabike",
+    "powerboat"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "combat-sports",
+   "sport": "combat",
+   "name": "Kampfsport (MMA, Wrestling)",
+   "names": {
+    "en": "Combat sports (MMA, wrestling)"
+   },
+   "group": "otherSports",
+   "rank": 8,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "mma",
+    "wrestling",
+    "lucha libre",
+    "pfl"
+   ],
+   "excluding": [],
+   "top": [],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "ncaa",
+   "sport": "collegeSports",
+   "name": "NCAA (College-Sport)",
+   "names": {
+    "en": "NCAA (college sports)"
+   },
+   "group": "us",
+   "rank": 9,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "ncaa"
+   ],
+   "excluding": [],
    "top": [],
    "notTop": [],
    "panelLeagues": []
