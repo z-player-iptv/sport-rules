@@ -398,6 +398,42 @@
    "panelLeagues": []
   },
   {
+   "id": "ger.dfb_pokal_women",
+   "sport": "football",
+   "name": "DFB-Pokal der Frauen",
+   "names": {
+    "en": "Women's DFB-Pokal",
+    "fr": "Coupe d’Allemagne féminine"
+   },
+   "group": "germany",
+   "rank": 5,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "dfb pokal der frauen",
+    "dfb pokal frauen",
+    "women s dfb pokal",
+    "womens dfb pokal"
+   ],
+   "excluding": [
+    "handball",
+    "basketball",
+    "volleyball",
+    "eishockey",
+    "hockey",
+    "tischtennis",
+    "futsal",
+    "u17",
+    "u20"
+   ],
+   "top": [
+    "finale",
+    "final"
+   ],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
    "id": "ger.2",
    "sport": "football",
    "name": "2. Bundesliga",
@@ -1484,7 +1520,8 @@
     "efl league one",
     "efl league two",
     "sky bet league one",
-    "sky bet league two"
+    "sky bet league two",
+    "efl trophy"
    ],
    "excluding": [
     "frauen",
@@ -1689,6 +1726,44 @@
     "kosovo",
     "lithuania",
     "serie c"
+   ],
+   "top": [
+    "finale",
+    "final"
+   ],
+   "notTop": [],
+   "panelLeagues": []
+  },
+  {
+   "id": "ita.supercoppa",
+   "sport": "football",
+   "name": "Supercoppa Italiana",
+   "names": {
+    "en": "Italian Super Cup",
+    "fr": "Supercoupe d’Italie"
+   },
+   "group": "italy",
+   "rank": 5,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "supercoppa italiana",
+    "italian supercup"
+   ],
+   "excluding": [
+    "handball",
+    "basketball",
+    "volleyball",
+    "eishockey",
+    "hockey",
+    "tischtennis",
+    "futsal",
+    "u17",
+    "u20",
+    "frauen",
+    "women",
+    "womens",
+    "damen"
    ],
    "top": [
     "finale",
@@ -2808,6 +2883,35 @@
    "panelLeagues": []
   },
   {
+   "id": "motorsport",
+   "sport": "motorsport",
+   "name": "Motorsport (Formel 2/3, Rallye)",
+   "names": {
+    "en": "Motorsport (F2/F3, rally)"
+   },
+   "group": "otherSports",
+   "rank": 7,
+   "shown": false,
+   "logo": null,
+   "keywords": [
+    "formel 2",
+    "formel 3",
+    "rallye",
+    "wrc",
+    "porsche supercup"
+   ],
+   "excluding": [],
+   "top": [
+    "rennen",
+    "race"
+   ],
+   "notTop": [
+    "training",
+    "qualifying"
+   ],
+   "panelLeagues": []
+  },
+  {
    "id": "nfl",
    "sport": "americanFootball",
    "name": "NFL",
@@ -3121,7 +3225,9 @@
     "skispringen",
     "ski jumping",
     "vierschanzentournee",
-    "skisprung"
+    "skisprung",
+    "4 schanzentournee",
+    "4 schanzen"
    ],
    "excluding": [],
    "top": [
@@ -3593,7 +3699,8 @@
     "ilt20",
     "odi",
     "wbbl",
-    "big bash"
+    "big bash",
+    "live bbl"
    ],
    "excluding": [],
    "top": [],
@@ -3714,7 +3821,8 @@
     "mma",
     "wrestling",
     "lucha libre",
-    "pfl"
+    "pfl",
+    "boxen"
    ],
    "excluding": [],
    "top": [],
